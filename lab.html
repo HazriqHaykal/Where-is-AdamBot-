@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.lab">Labs · Where is AdamBot?</title>
+  <meta name="description" content="Pick your lab: three browser simulations on echoes, time-of-flight and Gaussian sensor fusion.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <noscript><p class="noscript">This site needs JavaScript for the language toggle, videos and simulations.</p></noscript>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">
+        <svg class="logo-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3.5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="3.5" r="2.2" fill="var(--accent)"/><rect x="5" y="8" width="22" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 15v5M29 15v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.8" fill="currentColor"/><circle cx="20" cy="16" r="1.8" fill="currentColor"/><path d="M12.5 20.5q3.5 2.5 7 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="logo-name" translate="no">Where is AdamBot<span class="logo-q">?</span></span>
+      </a>
+      <div class="header-right">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open or close the menu" data-i18n-attr="aria-label:nav.menuLabel"><span class="bars" aria-hidden="true"></span><span class="menu-word" data-i18n="nav.menu">Menu</span></button>
+        <nav id="main-nav" class="main-nav" aria-label="Main" data-i18n-attr="aria-label:nav.label">
+          <ul>
+          <li><a href="index.html" data-i18n="nav.overview">Home</a></li>
+          <li><a href="gallery.html" data-i18n="nav.videos">Watch</a></li>
+          <li><a href="lab.html" aria-current="page" data-i18n="nav.lab">Labs</a></li>
+          <li><a href="challenges.html" data-i18n="nav.challenges">Quiz</a></li>
+          <li><a href="robot.html" data-i18n="nav.robot">Ask AdamBot</a></li>
+          <li><a href="reflection.html" data-i18n="nav.reflection">Reflection</a></li>
+          </ul>
+        </nav>
+        <span class="header-div" aria-hidden="true"></span>
+        <div class="lang-toggle" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label" translate="no">
+          <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button><button type="button" data-lang="bm" aria-pressed="false" lang="ms" title="Bahasa Melayu">BM</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <div class="section">
+      <div class="wrap" id="lab">
+        <div class="sec-head sec-head--page"><h1 data-i18n="lab.title">Pick your lab</h1></div>
+        <div class="tabs" role="tablist" aria-label="Simulations" data-i18n-attr="aria-label:lab.tabs">
+          <button type="button" class="tab" role="tab" id="tab-tier1" aria-controls="tier1" aria-selected="true"><span class="label" data-i18n="tier1">Ages 13–15</span><span class="tab-name" data-i18n="t1.name">Junior lab</span></button>
+          <button type="button" class="tab" role="tab" id="tab-tier2" aria-controls="tier2" aria-selected="false" tabindex="-1"><span class="label" data-i18n="tier2">Pre-U</span><span class="tab-name" data-i18n="t2.name">High school lab</span></button>
+          <button type="button" class="tab" role="tab" id="tab-tier3" aria-controls="tier3" aria-selected="false" tabindex="-1"><span class="label" data-i18n="tier3">Year 3+</span><span class="tab-name" data-i18n="t3.name">Undergraduate lab</span></button>
+        </div>
+
+        <section id="tier1" role="tabpanel" aria-labelledby="tab-tier1">
+          <div class="sim">
+            <div class="figbox">
+              <div class="figbox-head"><span data-i18n="t1.head">Junior lab · drag the obstacle</span><span class="figbox-pill is-clear" id="t1-status" data-dyn>Safe distance</span></div>
+              <div class="figbox-body"><canvas id="cv-t1" class="cv-t1" role="img" aria-label="Junior lab"></canvas></div>
+            </div>
+            <div class="sim-panel">
+              
+              <div class="ctl"><div class="ctl-row"><label for="t1-dist" data-i18n="t1.dist">Obstacle distance</label><span class="mono" id="t1-dist-out" data-dyn translate="no">180 cm</span></div><input type="range" id="t1-dist" min="35" max="320" step="1" value="180"></div>
+              <hr class="sim-sep"><div class="readouts"><div><span class="label" data-i18n-html="t1.reading">Reading</span><span class="readout-val" id="t1-reading" data-dyn aria-live="polite">Clear path</span></div><div><span class="label" data-i18n-html="t1.delay">Echo delay</span><span class="readout-val" id="t1-delay" data-dyn>10.5 ms</span></div></div>
+              <div class="sim-actions"><button type="button" class="btn btn-pulse" id="t1-pulse"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="5" cy="10" r="2" fill="currentColor"/><path d="M9 5.5q3 4.5 0 9M13 3q5 7 0 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span data-i18n="t1.pulse">Send sound pulse</span></button></div>
+            </div>
+          </div>
+          <div class="explain explain--card">
+            <div class="explain-text"><h2 data-i18n="t1.h">What is happening?</h2><p data-i18n="t1.p1">AdamBot sends a short burst of ultrasonic sound. It hits the obstacle, bounces back, and AdamBot measures how long the trip took. Sound in air travels at about 343 m/s, so the delay is tiny: at 180 cm it is only 10.5 milliseconds.</p><p data-i18n="t1.p2">AdamBot uses the delay to decide what to do. Under 85 cm it stops (“Obstacle ahead!”), from 85 to 154 cm it slows down, and from 155 cm it has a clear path. Drag the obstacle and watch the reading change.</p></div>
+            <div class="eq-chip"><p class="eq-chip-main" translate="no">d = (v × t) ÷ 2</p><p class="eq-chip-cap" data-i18n="lab.eqDist">Distance formula</p><p class="eq-chip-sub" translate="no">t (ms) = (d (m) × 2) / 343 × 1000</p></div>
+          </div>
+        </section>
+
+        <section id="tier2" role="tabpanel" aria-labelledby="tab-tier2" hidden>
+          <div class="sim">
+            <div class="figbox">
+              <div class="figbox-head"><span data-i18n="t2.head">High school lab · time-of-flight</span><span class="figbox-pill" translate="no">d = (v × t) / 2</span></div>
+              <div class="figbox-body"><p class="eq-line" id="t2-eq" translate="no" aria-live="polite">d = (343 m/s × 0.00175 s) / 2 ≈ 0.30 m</p><canvas id="cv-t2" class="cv-t2" role="img" aria-label="Echo timeline"></canvas></div>
+            </div>
+            <div class="sim-panel">
+              
+              
+              <div class="ctl"><div class="ctl-row"><label for="t2-time" data-i18n="t2.time">Round-trip time</label><span class="mono" id="t2-time-out" data-dyn translate="no">1.75 ms</span></div><input type="range" id="t2-time" min="0.25" max="12" step="0.25" value="1.75"></div>
+              <hr class="sim-sep"><div class="readouts"><div><span class="label" data-i18n-html="t2.speed">Speed of sound</span><span class="readout-val" id="t2-speed" data-dyn>343 m/s</span></div><div><span class="label" data-i18n-html="t2.distance">Distance</span><span class="readout-val" id="t2-distance" data-dyn>0.30 m</span></div></div>
+            </div>
+          </div>
+          <div class="explain explain--card">
+            <div class="explain-text"><h2 data-i18n="t2.h">How the calculator works</h2><p data-i18n="t2.p1">The sensor measures the round-trip time t: out to the wall and back. The sound travels the distance twice, so we halve it: d = (v × t) / 2.</p><p data-i18n="t2.p2">Example from Video 2: the echo comes back after 1.75 ms, which is 0.00175 s. Multiply 343 by 0.00175, then divide by two: d ≈ 0.30 m, about 30 centimetres.</p></div>
+            <div class="eq-chip"><p class="eq-chip-main eq-chip-main--sm" translate="no">v ≈ 343 m/s<br>d = (v × t) / 2</p><p class="eq-chip-cap" data-i18n="lab.eqRules">Calculation rules</p></div>
+          </div>
+        </section>
+
+        <section id="tier3" role="tabpanel" aria-labelledby="tab-tier3" hidden>
+          <div class="sim sim--fill">
+            <div class="figbox">
+              <div class="figbox-head"><span data-i18n="t3.head">Undergraduate lab · sensor fusion</span><span class="figbox-pill" id="t3-head-right" translate="no" data-dyn>σ_fused &lt; min(σ₁, σ₂)</span></div>
+              <div class="figbox-body">
+                <ul class="legend" id="t3-legend-fusion">
+                  <li><span class="sw sw-ink" aria-hidden="true"></span><span data-i18n="t3.legA">A odometry</span></li>
+                  <li><span class="sw sw--dash sw-muted" aria-hidden="true"></span><span data-i18n="t3.legB">B LiDAR</span></li>
+                  <li><span class="sw sw-acc" aria-hidden="true"></span><span data-i18n="t3.legF">fused</span></li>
+                </ul>
+                <ul class="legend" id="t3-legend-kalman" hidden>
+                  <li><span class="sw sw--dash sw-faint" aria-hidden="true"></span><span data-i18n="k.legStart">start</span></li>
+                  <li><span class="sw sw--dash sw-muted" aria-hidden="true"></span><span data-i18n="k.legPrior">predicted</span></li>
+                  <li><span class="sw sw-ink" aria-hidden="true"></span><span data-i18n="k.legMeas">measurement z</span></li>
+                  <li><span class="sw sw-acc" aria-hidden="true"></span><span data-i18n="k.legPost">updated</span></li>
+                </ul>
+                <canvas id="cv-t3" class="cv-t3" role="img" aria-label="Gaussian fusion chart"></canvas>
+              </div>
+            </div>
+            <div class="sim-panel">
+              <div class="seg" role="group" aria-label="Simulation mode" data-i18n-attr="aria-label:t3.modeLabel">
+                <button type="button" data-t3-mode="fusion" aria-pressed="true" data-i18n="t3.modeFusion">Two-sensor fusion</button>
+                <button type="button" data-t3-mode="kalman" aria-pressed="false" data-i18n="t3.modeKalman">1-D Kalman filter</button>
+              </div>
+              <div id="t3-fusion-ui">
+                
+              <div class="ctl"><div class="ctl-row"><label for="t3-m1" data-i18n="t3.m1">Odometry prediction (μ₁)</label><span class="mono" id="t3-m1-out" data-dyn translate="no">10.0 m</span></div><input type="range" id="t3-m1" min="1" max="19" step="0.1" value="10"></div>
+                
+              <div class="ctl"><div class="ctl-row"><label for="t3-s1" data-i18n="t3.s1">Odometry variance (σ₁²)</label><span class="mono" id="t3-s1-out" data-dyn translate="no">8.0 m²</span></div><input type="range" id="t3-s1" min="0.5" max="3.5" step="0.01" value="2.83"></div>
+                
+              <div class="ctl"><div class="ctl-row"><label for="t3-m2" data-i18n="t3.m2">LiDAR measurement (μ₂)</label><span class="mono" id="t3-m2-out" data-dyn translate="no">13.0 m</span></div><input type="range" id="t3-m2" min="1" max="19" step="0.1" value="13"></div>
+                
+              <div class="ctl"><div class="ctl-row"><label for="t3-s2" data-i18n="t3.s2">LiDAR variance (σ₂²)</label><span class="mono" id="t3-s2-out" data-dyn translate="no">2.0 m²</span></div><input type="range" id="t3-s2" min="0.5" max="3.5" step="0.01" value="1.41"></div>
+                <hr class="sim-sep"><div class="readouts"><div><span class="label" data-i18n-html="t3.fm">Fused mean</span><span class="readout-val readout-val--acc" id="t3-fm" data-dyn>12.40 m</span></div><div><span class="label" data-i18n-html="t3.fs">Fused variance <span class="nc">σ²</span></span><span class="readout-val" id="t3-fs" data-dyn>1.6 m²</span></div></div>
+                <p class="sim-note sim-note--info" id="t3-note" data-dyn aria-live="polite">The fused variance is <strong>20% smaller</strong> than the better sensor (2.0 m² → 1.6 m²).</p>
+              </div>
+              <div id="t3-kalman-ui" hidden>
+                <p class="sim-note" style="margin-top:0" data-i18n="k.intro">Set where AdamBot thinks he is, how far he drives and what his sensor reads. The chart shows one full cycle: predict, then update.</p>
+                <div class="ctl"><div class="ctl-row"><label for="k-mu0" data-i18n-html="k.mu0">Start estimate (μ₀)</label><span class="mono" id="k-mu0-out" data-dyn translate="no">4.0 m</span></div><input type="range" id="k-mu0" min="1" max="10" step="0.1" value="4"></div>
+                <div class="ctl"><div class="ctl-row"><label for="k-u" data-i18n-html="k.u">Distance driven (u)</label><span class="mono" id="k-u-out" data-dyn translate="no">5.0 m</span></div><input type="range" id="k-u" min="0" max="8" step="0.1" value="5"></div>
+                <div class="ctl"><div class="ctl-row"><label for="k-q" data-i18n-html="k.q">Motion noise (q)</label><span class="mono" id="k-q-out" data-dyn translate="no">1.00 m</span></div><input type="range" id="k-q" min="0.1" max="2" step="0.05" value="1"></div>
+                <div class="ctl"><div class="ctl-row"><label for="k-z" data-i18n-html="k.zIn">Sensor reading (z)</label><span class="mono" id="k-z-out" data-dyn translate="no">10.5 m</span></div><input type="range" id="k-z" min="1" max="19" step="0.1" value="10.5"></div>
+                <div class="ctl"><div class="ctl-row"><label for="k-r" data-i18n-html="k.r">Sensor noise (r)</label><span class="mono" id="k-r-out" data-dyn translate="no">0.80 m</span></div><input type="range" id="k-r" min="0.2" max="2" step="0.05" value="0.8"></div>
+                <hr class="sim-sep"><div class="readouts"><div><span class="label" data-i18n-html="k.est">Estimate <span class="nc">μ</span></span><span class="readout-val readout-val--acc" id="k-mu" data-dyn>9.99 m</span></div><div><span class="label" data-i18n-html="k.sigma">Uncertainty <span class="nc">σ</span></span><span class="readout-val" id="k-sigma" data-dyn>0.65 m</span></div></div>
+                <dl class="kstats"><div><dt data-i18n-html="k.pm">Predicted <span class="nc">μp</span></dt><dd id="k-pm" data-dyn>9.00 m</dd></div><div><dt data-i18n-html="k.ps">Predicted <span class="nc">σp</span></dt><dd id="k-ps" data-dyn>1.12 m</dd></div><div><dt data-i18n-html="k.gain">Kalman gain <span class="nc">K</span></dt><dd id="k-gain" data-dyn>0.66</dd></div></dl>
+                <p class="sim-note sim-note--info" id="k-note" data-dyn aria-live="polite">K = 0.66, so the estimate moves <strong>66% of the way</strong> from the prediction to the sensor reading.</p>
+              </div>
+            </div>
+          </div>
+          <div class="explain explain--card">
+            <div class="explain-text" id="t3-exp-fusion"><h2 data-i18n="t3.h">Why fusion works</h2><p data-i18n="t3.p1">Each sensor gives a belief: a best guess μ and a spread σ. The fused mean is a weighted average, and the weights are the inverse variances, so the more precise sensor counts more.</p><p data-i18n="t3.p2">The fused variance is always smaller than either input. In Kalman mode the same idea repeats over time: predict (uncertainty grows), measure, update (uncertainty shrinks).</p></div>
+            <div class="explain-text" id="t3-exp-kalman" hidden><h2 data-i18n="k.h">How the Kalman filter works</h2><p data-i18n="k.p1">Predict: AdamBot drives u metres, so his best guess moves to μp = μ₀ + u. Wheels slip, so the spread grows by the motion noise q.</p><p data-i18n="k.p2">Update: the sensor reads z with noise r. The Kalman gain K decides how far to move towards z. A precise sensor (small r) pulls the estimate hard; a noisy one barely moves it. Try making r bigger than σp and watch K drop below 0.5.</p></div>
+            <div class="eq-chip" id="t3-eqs-fusion"><p class="eq-chip-main eq-chip-main--sm" translate="no">μ = (σ₂²μ₁ + σ₁²μ₂) / (σ₁² + σ₂²)<br>σ² = σ₁²σ₂² / (σ₁² + σ₂²)</p><p class="eq-chip-cap" data-i18n="t3.eqs">Fusion equations</p><p class="eq-chip-sub" translate="no">N = (min(σ₁², σ₂²) − σ²) / min(σ₁², σ₂²) × 100</p></div>
+            <div class="eq-chip" id="t3-eqs-kalman" hidden><p class="eq-chip-main eq-chip-main--sm" translate="no">μp = μ₀ + u<br>σp² = σ₀² + q²<br>K = σp² / (σp² + r²)<br>μ = μp + K(z − μp)<br>σ² = (1 − K) σp²</p><p class="eq-chip-cap" data-i18n="k.eqs">Kalman equations</p><p class="eq-chip-sub" data-i18n="k.sub">Start uncertainty σ₀ = 0.5 m</p></div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <span class="footer-mark" translate="no">Where is AdamBot<span class="logo-q">?</span></span>
+        <p data-i18n="footer.tag">Sensors, sensor fusion and localization, told three ways.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer" data-i18n-attr="aria-label:footer.nav">
+        <a href="index.html" data-i18n="nav.overview">Home</a>
+        <a href="gallery.html" data-i18n="nav.videos">Watch</a>
+        <a href="lab.html" data-i18n="nav.lab">Labs</a>
+        <a href="challenges.html" data-i18n="nav.challenges">Quiz</a>
+        <a href="robot.html" data-i18n="nav.robot">Ask AdamBot</a>
+        <a href="reflection.html" data-i18n="nav.reflection">Reflection</a>
+      </nav>
+      <button class="footer-top" type="button" data-i18n="footer.top">Back to top ↑</button>
+    </div>
+    <div class="wrap footer-base">
+      <p data-i18n="footer.left">Where is AdamBot? · CSC4702 Robotic System Development · Sem 1 2026/2027</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

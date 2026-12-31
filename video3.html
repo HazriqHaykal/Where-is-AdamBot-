@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.v3">Video 3: How does AdamBot know where it is? · Where is AdamBot?</title>
+  <meta name="description" content="Video 3 of Where is AdamBot? (CSC4702).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <noscript><p class="noscript">This site needs JavaScript for the language toggle, videos and simulations.</p></noscript>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">
+        <svg class="logo-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3.5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="3.5" r="2.2" fill="var(--accent)"/><rect x="5" y="8" width="22" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 15v5M29 15v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.8" fill="currentColor"/><circle cx="20" cy="16" r="1.8" fill="currentColor"/><path d="M12.5 20.5q3.5 2.5 7 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="logo-name" translate="no">Where is AdamBot<span class="logo-q">?</span></span>
+      </a>
+      <div class="header-right">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open or close the menu" data-i18n-attr="aria-label:nav.menuLabel"><span class="bars" aria-hidden="true"></span><span class="menu-word" data-i18n="nav.menu">Menu</span></button>
+        <nav id="main-nav" class="main-nav" aria-label="Main" data-i18n-attr="aria-label:nav.label">
+          <ul>
+          <li><a href="index.html" data-i18n="nav.overview">Home</a></li>
+          <li><a href="gallery.html" aria-current="page" data-i18n="nav.videos">Watch</a></li>
+          <li><a href="lab.html" data-i18n="nav.lab">Labs</a></li>
+          <li><a href="challenges.html" data-i18n="nav.challenges">Quiz</a></li>
+          <li><a href="robot.html" data-i18n="nav.robot">Ask AdamBot</a></li>
+          <li><a href="reflection.html" data-i18n="nav.reflection">Reflection</a></li>
+          </ul>
+        </nav>
+        <span class="header-div" aria-hidden="true"></span>
+        <div class="lang-toggle" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label" translate="no">
+          <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button><button type="button" data-lang="bm" aria-pressed="false" lang="ms" title="Bahasa Melayu">BM</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="vp">
+
+    <div class="wrap">
+      <div class="vp-intro">
+        <a class="vp-back" href="gallery.html" data-i18n="vp.back">← All videos</a>
+        <p class="vp-meta"><span data-i18n="vp.meta3">Video 03 · Undergraduate &amp; pro</span> · <!-- PLACEHOLDER: duration (auto-replaced once the file plays) --><span data-duration="3" translate="no">04:55</span></p>
+        <h1 class="vp-title" data-i18n="v3.title">How does AdamBot know where it is?</h1>
+        <p class="vp-lead" data-i18n="v3.summary">Rover 67, a campus delivery robot, has to carry a parcel from the main hall to the library. It has a map, but GPS bounces off buildings and its wheels slip on gravel, so it never knows exactly where it is. We follow Rover as it estimates its pose (x, y, θ), uses Bayes’ rule to work out which red door it is next to, describes its uncertainty with a Gaussian, and fuses odometry with LiDAR in a one-dimensional Kalman filter.</p>
+        <aside class="vp-story" aria-labelledby="vp-story-label"><div class="vp-story-head"><svg class="vp-story-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3.5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="3.5" r="2.2" fill="var(--accent)"/><rect x="5" y="8" width="22" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 15v5M29 15v5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16" r="1.8" fill="currentColor"/><circle cx="20" cy="16" r="1.8" fill="currentColor"/><path d="M12.5 20.5q3.5 2.5 7 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><p class="vp-story-title" id="vp-story-label" data-i18n="vp.storyL">AdamBot’s story</p><span class="vp-story-count" data-i18n="vp.story3">Chapter 3 of 3</span></div><ol class="vp-chapters"><li class="is-done"><a class="vp-ch" href="video1.html"><span class="vp-ch-dot" aria-hidden="true">✓</span><span class="vp-ch-name"><span class="vp-ch-num" data-i18n="vp.chN1">Chapter 1</span><span data-i18n="vp.ch1">Seeing with sound</span></span></a></li><li class="is-done"><a class="vp-ch" href="video2.html"><span class="vp-ch-dot" aria-hidden="true">✓</span><span class="vp-ch-name"><span class="vp-ch-num" data-i18n="vp.chN2">Chapter 2</span><span data-i18n="vp.ch2">Measuring distance</span></span></a></li><li class="is-current" aria-current="step"><span class="vp-ch"><span class="vp-ch-dot" aria-hidden="true">3</span><span class="vp-ch-name"><span class="vp-ch-num" data-i18n="vp.chN3">Chapter 3</span><span data-i18n="vp.ch3">Finding the way</span></span></span></li></ol><p class="vp-story-text" data-i18n="v3.story">AdamBot can now measure exact distances. But crossing a whole campus takes more than one sensor. Meet AdamBot’s friend Rover 67, a delivery robot that has to work out where it is when GPS bounces and its wheels slip.</p></aside>
+      </div>
+
+      <section class="journey fade-in" id="journey" aria-labelledby="journey-title">
+        <div class="journey-head">
+          <h2 class="label" id="journey-title" data-i18n="v3.jLabel">Rover’s route, scene by scene</h2>
+          <button class="journey-toggle" id="j-toggle" type="button" aria-pressed="false">Pause</button>
+        </div>
+        <div class="journey-stage">
+          <svg viewBox="0 0 1000 230" role="img" aria-label="Animated map: Rover 67 drives from the main hall to the library." data-i18n-attr="aria-label:v3.jAlt" font-family="JetBrains Mono, ui-monospace, monospace">
+            <g class="j-bld">
+              <rect x="26" y="128" width="84" height="66" rx="3"/><path d="M20 130 L68 104 L116 130Z"/>
+              <rect x="180" y="96" width="130" height="46" rx="3"/><rect x="214" y="190" width="120" height="30" rx="3"/>
+              <rect x="862" y="34" width="104" height="74" rx="3"/><path d="M856 36 L914 12 L972 36Z"/>
+              <rect x="900" y="78" width="28" height="30" class="j-door-lib"/>
+            </g>
+            <text class="j-lbl" x="68" y="214" text-anchor="middle" data-i18n="v3.jHall">Main hall</text>
+            <text class="j-lbl" x="914" y="128" text-anchor="middle" data-i18n="v3.jLib">Library</text>
+            <g class="j-gravel"><circle cx="392" cy="176" r="2"/><circle cx="402" cy="166" r="1.6"/><circle cx="414" cy="175" r="2.2"/><circle cx="425" cy="165" r="1.5"/><circle cx="437" cy="177" r="2"/><circle cx="448" cy="167" r="1.8"/><circle cx="458" cy="175" r="1.5"/><circle cx="408" cy="171" r="1.2"/><circle cx="443" cy="172" r="1.3"/></g>
+            <text class="j-lbl j-lbl--s" x="425" y="153" text-anchor="middle" data-i18n="v3.jGravel">gravel</text>
+            <g class="j-walk">
+              <line x1="540" y1="36" x2="800" y2="36"/><line x1="548" y1="36" x2="548" y2="96"/><line x1="792" y1="36" x2="792" y2="96"/>
+              <rect x="561" y="44" width="18" height="28" class="j-d j-d--g"/><rect x="606" y="44" width="18" height="28" class="j-d j-d--r"/>
+              <rect x="651" y="44" width="18" height="28" class="j-d j-d--g"/><rect x="696" y="44" width="18" height="28" class="j-d j-d--r"/>
+              <rect x="741" y="44" width="18" height="28" class="j-d j-d--g"/>
+              <path id="j-corner" class="j-corner" d="M722 44 V72 H734"/>
+            </g>
+            <text id="j-q1" class="j-q j-fx" x="615" y="32" text-anchor="middle">?</text>
+            <text id="j-q2" class="j-q j-fx" x="705" y="32" text-anchor="middle">?</text>
+            <path id="j-route" class="j-route" d="M120 170 H470 Q500 170 500 140 V110 Q500 80 530 80 H860"/>
+            <path id="j-trail" class="j-trail" d="M120 170 H470 Q500 170 500 140 V110 Q500 80 530 80 H860"/>
+            <g id="j-gps"></g>
+            <g id="j-gps-in" class="j-fx"><circle cx="246" cy="118" r="4.5" class="j-gpsdot j-gpsdot--in"/><text class="j-lbl j-lbl--acc" x="246" y="88" text-anchor="middle" data-i18n="v3.jGps">GPS: inside?</text></g>
+            <circle id="j-ring" class="j-ring" r="13"/>
+            <g id="j-cone" class="j-fx"><path class="j-cone" d="M0 0 L-42 -58 L42 -58Z"/></g>
+            <g id="j-lidar" class="j-fx"><line class="j-lidar" x1="0" y1="0" x2="0" y2="0"/></g>
+            <g id="j-ghost" class="j-ghost j-fx"><rect x="-13" y="-8" width="26" height="14" rx="3"/><text x="0" y="22" text-anchor="middle" data-i18n="v3.jGhost">odometry thinks</text></g>
+            <g id="j-rover">
+              <g id="j-slip" class="j-fx"><path class="j-slipmark" d="M-20 4 h-6 M-20 -4 h-8 M-20 10 h-5"/></g>
+              <g id="j-heading" class="j-fx"><line class="j-head" x1="14" y1="0" x2="38" y2="0"/><path class="j-headtip" d="M38 -4 L45 0 L38 4Z"/><text class="j-theta" x="30" y="-8" text-anchor="middle">θ</text></g>
+              <rect class="j-body" x="-13" y="-8" width="26" height="14" rx="3"/>
+              <rect class="j-box" x="-6" y="-15" width="12" height="8" rx="1"/>
+              <circle class="j-wheel" cx="-8" cy="7" r="3.4"/><circle class="j-wheel" cx="8" cy="7" r="3.4"/>
+              <circle class="j-eye" cx="10" cy="-2" r="1.8"/>
+            </g>
+            <g id="j-tick" class="j-fx"><circle cx="705" cy="16" r="9" class="j-tickbg"/><path d="M700 16 l4 4 l7 -8" class="j-tickmark"/></g>
+            <g id="j-parcel" class="j-fx"><rect x="905" y="58" width="16" height="12" rx="1.5" class="j-box"/><path d="M913 58 v12" class="j-ribbon"/></g>
+          </svg>
+          <span class="journey-bar" aria-hidden="true"><i id="j-bar"></i></span>
+        </div>
+        <div class="journey-foot">
+          <p class="journey-cap" id="j-cap">Rover 67 leaves the main hall with a parcel.</p>
+          <div class="journey-steps" role="group" aria-label="Steps" data-i18n-attr="aria-label:v3.jSteps">
+            <button type="button" class="j-step">1</button><button type="button" class="j-step">2</button><button type="button" class="j-step">3</button><button type="button" class="j-step">4</button><button type="button" class="j-step">5</button><button type="button" class="j-step">6</button><button type="button" class="j-step">7</button>
+          </div>
+        </div>
+      </section>
+      <section class="vp-learn-sec fade-in" aria-labelledby="vp-learn-title">
+        <h2 class="vp-h2" id="vp-learn-title" data-i18n="vp.learn">What you will learn</h2>
+        <ol class="vp-learn stagger">
+            <li><span class="vp-learn-num" aria-hidden="true">01</span><p data-i18n="v3.l1">Why GPS noise and bias, and wheel slip in odometry, mean no single sensor can be trusted on its own.</p></li>
+            <li><span class="vp-learn-num" aria-hidden="true">02</span><p data-i18n="v3.l2">How Markov localization updates a belief with Bayes’ rule, and how a Gaussian (μ, σ²) describes uncertainty.</p></li>
+            <li><span class="vp-learn-num" aria-hidden="true">03</span><p data-i18n="v3.l3">How the Kalman gain weights prediction against measurement, and why predict, measure, correct shrinks the variance.</p></li>
+        </ol>
+      </section>
+
+      <div class="vp-player">
+        <div class="player" data-video="3">
+              <video controls preload="metadata" playsinline hidden aria-label="Video 3: How does AdamBot know where it is?" data-i18n-attr="aria-label:v3.videoLabel"><source src="assets/video3.mp4" type="video/mp4"></video>
+              <div class="poster" role="img" aria-label="Video 3 poster. The video file has not been added yet." data-i18n-attr="aria-label:v3.posterAlt">
+                <div class="poster-top"><span data-i18n="v3.poster">Video 03 · Undergraduate</span><!-- PLACEHOLDER: video duration (auto-replaced once the file plays) --><span data-duration="3" translate="no">04:55</span></div>
+                <div class="poster-wave" aria-hidden="true"><i style="height:7.800000000000001px;animation-delay:-0.00s"></i><i style="height:5.2px;animation-delay:-0.13s"></i><i style="height:10.4px;animation-delay:-0.26s"></i><i style="height:18.2px;animation-delay:-0.39s"></i><i style="height:33.800000000000004px;animation-delay:-0.52s"></i><i style="height:44.2px;animation-delay:-0.65s"></i><i style="height:18.2px;animation-delay:-0.78s"></i><i style="height:15.600000000000001px;animation-delay:-0.91s"></i><i style="height:10.4px;animation-delay:-1.04s"></i><i style="height:7.800000000000001px;animation-delay:-1.17s"></i><i style="height:15.600000000000001px;animation-delay:-1.30s"></i><i style="height:20.8px;animation-delay:-1.43s"></i><i style="height:13px;animation-delay:-1.56s"></i><i style="height:23.400000000000002px;animation-delay:-1.69s"></i><i style="height:28.6px;animation-delay:-1.82s"></i><i style="height:28.6px;animation-delay:-1.95s"></i><i style="height:18.2px;animation-delay:-2.08s"></i><i style="height:10.4px;animation-delay:-2.21s"></i><i style="height:7.800000000000001px;animation-delay:-2.34s"></i><i style="height:7.800000000000001px;animation-delay:-2.47s"></i><i style="height:15.600000000000001px;animation-delay:-2.60s"></i><i style="height:26px;animation-delay:-2.73s"></i><i style="height:33.800000000000004px;animation-delay:-2.86s"></i></div>
+                <div class="poster-bottom"><span class="poster-play" aria-hidden="true"></span><div><div class="poster-file" data-i18n="v3.add">Add assets/video3.mp4 to play</div><div class="poster-title" data-i18n="d3.title">How does AdamBot know where it is?</div></div></div>
+                <span class="poster-bar" aria-hidden="true"></span>
+              </div>
+            </div>
+      </div>
+        <section class="v3-bayes fade-in" aria-labelledby="bayes-title">
+        <div class="bayes-panel" id="bayes">
+          <div class="bayes-copy">
+            <p class="label" data-i18n="v3.bKicker">Scene 7 · Markov localization</p>
+            <h2 id="bayes-title" data-i18n-html="v3.bH2">Which <em>red</em> door?</h2>
+            <p data-i18n-html="v3.bText">Five doors, all equally likely. The camera sees red, and it is three times as likely to report red at a red door. Bayes’ rule multiplies each door’s prior by that likelihood, then rescales so the total is 100%.</p>
+            <p class="formula" translate="no">P(red door | red) = (3 × 0.2) / 1.8 ≈ 0.33
+P(green door | red) = (1 × 0.2) / 1.8 ≈ 0.11</p>
+            <button class="btn bayes-btn" id="bayes-play" type="button" data-i18n="v3.bBtn">Replay: camera sees red</button>
+          </div>
+          <figure class="bayes-fig">
+            <div class="bayes-doors" role="img" aria-label="Five doors with probability bars, in the order green, red, green, red, green." data-i18n-attr="aria-label:v3.bAlt">
+              <div class="bd bd--green"><span class="bd-pct" translate="no">20%</span><span class="bd-bar"><i></i></span><span class="bd-door"></span></div>
+              <div class="bd bd--red"><span class="bd-pct" translate="no">20%</span><span class="bd-bar"><i></i></span><span class="bd-door"></span></div>
+              <div class="bd bd--green"><span class="bd-pct" translate="no">20%</span><span class="bd-bar"><i></i></span><span class="bd-door"></span></div>
+              <div class="bd bd--red"><span class="bd-pct" translate="no">20%</span><span class="bd-bar"><i></i></span><span class="bd-door"></span></div>
+              <div class="bd bd--green"><span class="bd-pct" translate="no">20%</span><span class="bd-bar"><i></i></span><span class="bd-door"></span></div>
+            </div>
+            <p class="bayes-status" id="bayes-status" aria-live="polite">Before the camera: 20% at every door.</p>
+          </figure>
+        </div>
+        </section>
+        <section class="v3-fusion fade-in" aria-labelledby="fusion-title">
+        <p class="label v3-fusion-lead" data-i18n="v3.fusionLead">The worked example from the video</p>
+        <div class="fusion-panel on-dark">
+          <div>
+            <p class="label" data-i18n="fusion.kicker">Rover on the covered walkway</p>
+            <h2 id="fusion-title" data-i18n-html="fusion.h2">Two uncertain estimates make one <em>confident</em> one.</h2>
+            <p data-i18n-html="fusion.text">After slipping on gravel, Rover’s movement prediction says 10 m (σ² = 8 m²). Matching LiDAR against the map says 13 m (σ² = 2 m²). The Kalman gain is K = 8 / (8 + 2) = 0.8, so the estimate moves 80% of the way to <strong>12.4 m</strong> and the variance drops to 1.6 m². Rover has not moved a centimetre. Only its estimate has changed.</p>
+            <p class="formula fx-formula" translate="no"><span class="fx-line">K = σ²ₚ / (σ²ₚ + σ²ₘ) = 8 / (8 + 2) = 0.8</span><span class="fx-line">μ = μₚ + K(z − μₚ) = 10 + 0.8 × 3 = 12.4 m</span><span class="fx-line">σ² = (1 − K) σ²ₚ = 0.2 × 8 = 1.6 m²</span></p>
+          </div>
+          <figure style="margin:0">
+            <ul class="legend">
+              <li><span class="sw sw-a" aria-hidden="true"></span><span data-i18n="fusion.legA">Prediction, odometry (10 m)</span></li>
+              <li><span class="sw sw--dash sw-b" aria-hidden="true"></span><span data-i18n="fusion.legB">Measurement, LiDAR (13 m)</span></li>
+              <li><span class="sw sw-f" aria-hidden="true"></span><span data-i18n="fusion.legF">Fused (12.4 m)</span></li>
+            </ul>
+            <svg id="fusion-svg" class="fusion-svg" viewBox="0 0 400 176" role="img" aria-label="Two bell curves: the odometry prediction at 10 metres with variance 8 square metres, and the LiDAR measurement at 13 metres with variance 2 square metres. The fused curve peaks at 12.4 metres and is the narrowest, with variance 1.6 square metres." data-i18n-attr="aria-label:fusion.alt">
+              <path id="fx-af" fill="var(--panel)" fill-opacity=".07"/><path id="fx-a" fill="none" stroke="var(--panel)" stroke-width="1.5"/>
+              <path id="fx-bf" fill="var(--rule)" fill-opacity=".07"/><path id="fx-b" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <path id="fx-ff" fill="var(--accent)" fill-opacity=".22"/><path id="fx-f" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+              <path d="M0 135.5H400" stroke="var(--accent)" stroke-width="1.5"/>
+            </svg>
+            <p class="fusion-result"><span data-i18n="fusion.result">Fused result</span>: <span translate="no">μ = <output id="fx-mu">12.4</output> m, σ² = <output id="fx-var">1.6</output> m²</span></p>
+            <button class="fx-replay" id="fx-replay" type="button"><span aria-hidden="true">↻</span> <span data-i18n="v3.fReplay">Replay</span></button>
+          </figure>
+        </div>
+        </section>
+
+        <section class="vp-scenes-sec fade-in" aria-labelledby="vp-scenes-title">
+          <h2 class="vp-h2" id="vp-scenes-title" data-i18n="v3.scenes">Inside the video</h2>
+          <p class="vp-scenes-lead" data-i18n="v3.scenesLead">Ten short scenes follow one delivery. Every idea is introduced when Rover needs it.</p>
+          <ol class="vp-scenes stagger">
+            <li><span class="vp-scene-num" aria-hidden="true">01</span><div><h3 data-i18n="v3.s1t">The big question</h3><p data-i18n="v3.s1d">How does a robot know where it is, when no one tells it where to turn or stop?</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">02</span><div><h3 data-i18n="v3.s2t">Meet Rover 67</h3><p data-i18n="v3.s2d">A campus delivery robot takes a parcel from the main hall to the library. It has a map, but where is it on that map?</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">03</span><div><h3 data-i18n="v3.s3t">Why not just use GPS?</h3><p data-i18n="v3.s3d">Signals bounce off buildings. Readings jump around (noise) and shift one way (bias), until GPS puts Rover inside a building.</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">04</span><div><h3 data-i18n="v3.s4t">What else can Rover use?</h3><p data-i18n="v3.s4d">Wheel encoders and an IMU sense Rover’s own motion (proprioceptive). LiDAR, the camera and GPS sense the world (exteroceptive).</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">05</span><div><h3 data-i18n="v3.s5t">When sensors get it wrong</h3><p data-i18n="v3.s5d">On gravel the wheels slip. The encoders keep counting, so wheel odometry overestimates the distance, and errors build up.</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">06</span><div><h3 data-i18n="v3.s6t">Understanding localization</h3><p data-i18n="v3.s6d">Position x, y and heading θ together form the pose. Localization estimates the pose.</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">07</span><div><h3 data-i18n="v3.s7t">Where could Rover be?</h3><p data-i18n="v3.s7d">Five doors, 20% each. The camera sees red, three times as likely at a red door, so Bayes’ rule gives each red door about 33%. This is Markov localization.</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">08</span><div><h3 data-i18n="v3.s8t">How certain is Rover?</h3><p data-i18n="v3.s8d">LiDAR matches a unique corner to the map. The remaining doubt is a Gaussian: mean, standard deviation and variance.</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">09</span><div><h3 data-i18n="v3.s9t">Sensor fusion and the Kalman filter</h3><p data-i18n="v3.s9d">Prediction 10 m (σ² 8), LiDAR 13 m (σ² 2). K = 0.8 gives 12.4 m with σ² 1.6 m².</p></div></li>
+            <li><span class="vp-scene-num" aria-hidden="true">10</span><div><h3 data-i18n="v3.s10t">Mission accomplished</h3><p data-i18n="v3.s10d">Predict, measure, correct, again and again, until the parcel reaches the library.</p></div></li>
+          </ol>
+        </section>
+
+    </div>
+
+    <section class="vp-band" aria-labelledby="vp-key-label">
+      <div class="wrap vp-band-grid fade-in">
+        <div>
+          <h2 class="label" id="vp-key-label" data-i18n="vp.key">Key idea</h2>
+          <p class="vp-key-text" data-i18n="v3.keyText">Trust each estimate according to its variance. The Kalman gain moves the prediction towards the measurement, and the new variance is smaller than either input.</p>
+        </div>
+        <div class="vp-formulas">
+          <h3 class="label" data-i18n="vp.formulas">The formulas</h3>
+          <p class="formula vp-formula" translate="no">P(x | z) ∝ P(z | x) · P(x)
+K = σ²ₚ / (σ²ₚ + σ²ₘ)
+μ = μₚ + K(z − μₚ)
+σ² = (1 − K) σ²ₚ</p>
+          <p class="vp-note" data-i18n="v3.bayesNote">Bayes’ rule in the video: red-door prior 0.2, likelihood 3 vs 1, so P = (3 × 0.2) / (2 × 3 × 0.2 + 3 × 1 × 0.2) ≈ 0.33 for each red door.</p>
+          <p class="vp-note" data-i18n="v3.unitNote">μ and z are positions in metres, so the variances σ² are in square metres. Subscript p is the movement prediction and m is the measurement (LiDAR); z is the measured value. In the video: 10 + 0.8 × (13 − 10) = 12.4 m and (1 − 0.8) × 8 = 1.6 m².</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="vp-words-sec fade-in" aria-labelledby="vp-words-title">
+        <h2 class="vp-h2" id="vp-words-title" data-i18n="vp.words">Words to know</h2>
+        <dl class="vp-words stagger">
+            <div><dt data-i18n="g.loc.t">Localization and pose</dt><dd data-i18n="g.loc.d">estimating the robot’s pose on a map: its position x, y and its heading θ.</dd></div>
+            <div><dt data-i18n="g.noise.t">Noise and bias</dt><dd data-i18n="g.noise.d">noise makes readings jump around at random; bias shifts them consistently in one direction, like GPS reflecting off walls.</dd></div>
+            <div><dt data-i18n="g.prop.t">Proprioceptive / exteroceptive</dt><dd data-i18n="g.prop.d">sensors that measure the robot’s own motion (encoders, IMU) versus sensors that observe the world (GPS, LiDAR, camera).</dd></div>
+            <div><dt data-i18n="g.odo.t">Wheel odometry</dt><dd data-i18n="g.odo.d">estimating distance from wheel rotations and wheel size. Wheel slip makes it overestimate, and the errors build up over time.</dd></div>
+            <div><dt data-i18n="g.markov.t">Markov localization</dt><dd data-i18n="g.markov.d">keeping a probability for every possible location: each move spreads it out, and each observation sharpens it with Bayes’ rule.</dd></div>
+            <div><dt data-i18n="g.gauss.t">Gaussian distribution</dt><dd data-i18n="g.gauss.d">a bell-shaped belief. The mean μ is the best estimate and the standard deviation σ is the spread.</dd></div>
+            <div><dt data-i18n="g.var.t">Variance (σ²)</dt><dd data-i18n="g.var.d">the standard deviation squared. A smaller variance means a more precise estimate, so it decides how much each estimate is trusted.</dd></div>
+            <div><dt data-i18n="g.fusion.t">Sensor fusion</dt><dd data-i18n="g.fusion.d">combining information from different sources into one better estimate.</dd></div>
+            <div><dt data-i18n="g.kal.t">Kalman gain (K)</dt><dd data-i18n="g.kal.d">how far to move from the prediction towards the measurement: K = σ²ₚ / (σ²ₚ + σ²ₘ). In the video, K = 0.8.</dd></div>
+        </dl>
+        <div class="note-box"><h2 data-i18n="v3.intlTitle">A note for international viewers</h2><p data-i18n="v3.intl">This video uses clear English, short sentences and standard notation (x, y, θ, μ, σ², K). A few light jokes and everyday phrases, such as “tricks up its sleeve”, are not needed to follow the maths. We recommend turning on subtitles. Every number on screen matches the worked example on this page.</p></div>
+      </section>
+
+      <section class="vp-close fade-in" aria-labelledby="vp-close-title">
+        <h2 id="vp-close-title" data-i18n="vp.tryTitle">Now try it yourself.</h2>
+        <p data-i18n="v3.tryText">Set the odometry and LiDAR noise in the fusion demo, or switch to 1-D Kalman mode to watch predict, measure, correct repeat.</p>
+        <a class="btn vp-cta" href="lab.html#tier3" data-i18n="vp.try">Try it in the lab →</a>
+      </section>
+
+      <nav class="vp-pn fade-in" aria-label="Video pages" data-i18n-attr="aria-label:vp.nav">
+          <a class="vp-pn-prev" href="video2.html"><span class="label" data-i18n="vp.prev">← Previous video</span><span class="vp-pn-title" data-i18n="v2.title">How does AdamBot measure distance?</span></a>
+      </nav>
+    </div>
+
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <span class="footer-mark" translate="no">Where is AdamBot<span class="logo-q">?</span></span>
+        <p data-i18n="footer.tag">Sensors, sensor fusion and localization, told three ways.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer" data-i18n-attr="aria-label:footer.nav">
+        <a href="index.html" data-i18n="nav.overview">Home</a>
+        <a href="gallery.html" data-i18n="nav.videos">Watch</a>
+        <a href="lab.html" data-i18n="nav.lab">Labs</a>
+        <a href="challenges.html" data-i18n="nav.challenges">Quiz</a>
+        <a href="robot.html" data-i18n="nav.robot">Ask AdamBot</a>
+        <a href="reflection.html" data-i18n="nav.reflection">Reflection</a>
+      </nav>
+      <button class="footer-top" type="button" data-i18n="footer.top">Back to top ↑</button>
+    </div>
+    <div class="wrap footer-base">
+      <p data-i18n="footer.left">Where is AdamBot? · CSC4702 Robotic System Development · Sem 1 2026/2027</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
